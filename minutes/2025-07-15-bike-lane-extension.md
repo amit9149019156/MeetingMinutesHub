@@ -6,7 +6,7 @@
 - Chair: Marcus Ibe
 - Follow-up Owner: @tomas-r
 - Decision: Approved
-- Attendance Ledger: annex-b
+- Attendance Ledger: annex-a
 - Topic: Bike Lane Extension
 
 ## Attendance
