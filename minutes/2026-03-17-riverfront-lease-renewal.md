@@ -6,7 +6,7 @@
 - Chair: Marcus Ibe
 - Follow-up Owner: @lena-w
 - Decision: Approved
-- Attendance Ledger: annex-b
+- Attendance Ledger: annex-a
 - Topic: Riverfront Lease Renewal
 
 ## Attendance
