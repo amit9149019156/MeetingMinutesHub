@@ -6,7 +6,7 @@
 - Chair: Dana Whitfield
 - Follow-up Owner: @jchen
 - Decision: Approved
-- Attendance Ledger: annex-b
+- Attendance Ledger: annex-a
 - Topic: Emergency Sirens Upgrade
 
 ## Attendance
